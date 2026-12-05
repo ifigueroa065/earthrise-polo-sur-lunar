@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Relieve LRO LOLA (~115 MB): se descarga, no se sube
+data/raw/*.IMG
+data/raw/*.img
+data/raw/*.LBL
+data/raw/*.lbl
